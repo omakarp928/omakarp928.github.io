@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.omakarp928.twa",
+    "sha256_cert_fingerprints": ["01:1D:3F:BD:FD:C4:D0:7C:1B:49:2D:A4:73:33:ED:27:B8:9C:27:EC:55:00:C4:57:D6:F2:66:24:3C:54:8A:E4"]
+  }
+}]
